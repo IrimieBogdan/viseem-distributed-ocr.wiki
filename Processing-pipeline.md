@@ -1,0 +1,3 @@
+Workers use the pipeline described in the diagram below. In the first step, PDF files are converted to JPG and split in pages. The second step cleans the pages from artifacts and saves them in PNG format, while the forth and last step uses tesseract-ocr library to perform character recognition and saves the results in TXT files.
+
+![Processing pipeline](https://docs.google.com/drawings/d/1GnrWqcJSv_5jAZJ8OK4CdxGmAB7o4jAe732JJ4QCNGY/pub?w=1355&h=367)
